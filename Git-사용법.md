@@ -41,6 +41,6 @@ Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성
 이슈는 아래 양식으로 탑재한다.
 
 ```
-## Overview (Required)
--
+## 추가 기능개발
+- 
 ```
