@@ -32,7 +32,7 @@ Branch의 Naming Rule은 1.2.1을 따른다. Branch는 가능한 한 작업단�
 feature/기능설명-이슈번호, fix/기능설명-이슈번호
 
 Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성되는 번호와 Issue의 간략한 설명 등을 조합하여 Branch의 이름을 결정한다.  
-<Prefix>/<Description>-<Issue_Number> 의 양식을 따른다.
+`<Prefix>/<Description>-<Issue_Number>` 의 양식을 따른다.
 
 # 1.3. Issue  
 
@@ -51,4 +51,43 @@ Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성
 
 - todo 객체 유효성 판단...
 - ...
+```
+
+# 1.4. Commit
+
+## 1.4.1. Commit Rule
+
+`<Prefix>: <Description>-<Issue_Number>`
+
+- fix : 버그, 오류 해결
+- feat : 새로운 기능 구현
+- docs : README나 WIKI 등의 문서 개정
+- refactor : 내부 로직은 변경 하지 않고 기존의 코드를 개선하는 리팩토링 시
+- chore : 그 이외의 잡일/ 버전 코드 수정, 패키지 구조 변경, 파일 이동, 가독성이나 변수명, reformat 등
+- ui : 레이아웃 코드만 추가되거나 수정되었을 시
+- test : 테스트 코드 추가
+
+## 1.4.2. Commit Example
+
+```
+feat: room DB 기반 작업 추가-#7
+docs: 리드미 파일에 개발자 추가-#24
+```
+
+# 1.5. Pull Request
+
+Pull Request는 아래 양식으로 요청을 보낸다.
+
+```
+## Issue
+- close #ISSUE_NUMBER
+
+## Overview (Required)
+- [ ] 
+
+## Links
+-
+
+## Screenshot
+
 ```
