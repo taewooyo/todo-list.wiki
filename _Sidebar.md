@@ -5,7 +5,7 @@
 
 ## 💡  Ground Rule
 
-[Git 사용법](https://github.com/noogabob/noogabob-document/wiki/의사소통)  
+[Git 사용법](https://github.com/bn-tw2020/todo-list/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95)  
 [Coding Convention]()  
 
 
