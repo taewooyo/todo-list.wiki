@@ -31,7 +31,8 @@ Branch의 Naming Rule은 1.2.1을 따른다. Branch는 가능한 한 작업단�
 
 feature/기능설명-이슈번호, fix/기능설명-이슈번호
 
-Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성되는 번호와 Issue의 간략한 설명 등을 조합하여 Branch의 이름을 결정한다. <Prefix>/<Description>-<Issue_Number> 의 양식을 따른다.
+Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성되는 번호와 Issue의 간략한 설명 등을 조합하여 Branch의 이름을 결정한다.  
+<Prefix>/<Description>-<Issue_Number> 의 양식을 따른다.
 
 # 1.3. Issue  
 
@@ -42,6 +43,12 @@ Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성
 이슈는 아래 양식으로 탑재한다.
 
 ```
-## 추가 기능개발
-- 
+## Description
+
+> TODO ADD Api 개발
+
+## Progress
+
+- todo 객체 유효성 판단...
+- ...
 ```
