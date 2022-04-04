@@ -83,7 +83,7 @@ Pull Request는 아래 양식으로 요청을 보낸다.
 - close #ISSUE_NUMBER
 
 ## Overview (Required)
-- [ ] 
+- 
 
 ## Links
 -
