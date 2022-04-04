@@ -1,6 +1,6 @@
 [Team]() 
 
-[Git 사용법]()  
+[Git 사용법](https://github.com/bn-tw2020/todo-list/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95)  
 
 [Coding Convention]() 
 
