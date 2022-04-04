@@ -1,6 +1,6 @@
-1.1. Rules
+# 1.1. Rules
 
-1.1.1. Git Flow
+## 1.1.1. Git Flow
 
 1. 특정 작업에 대한 이슈를 생성한다.
 2. Feature branch를 생성한다. => ex) feature/add-api-(이슈번호)
@@ -8,7 +8,7 @@
 4. Merge 중 어려운 점이 있으면 같이 해결하거나 슬랙, zoom(줌)으로 의논한다.
 5. 종료된 Issue와 Pull request의 Label과 Project를 관리한다.
 
-1.1.2. ETC.
+## 1.1.2. ETC.
 
 협업 시 준수해야 할 규칙은 다음과 같다.
 
@@ -17,12 +17,13 @@
 3. 본인의 Pull Request는 같은 분야 사람과 논의 후에 Merge한다.
 4. Commit, Push, Merge, Pull Request 등 모든 작업은 앱이 정상적으로 실행되는지 확인 후 수행한다.
 
-1.2. Branch
+# 1.2. Branch
 
 Branch의 Naming Rule은 1.2.1을 따른다. Branch는 가능한 한 작업단위, 기능단위로 생성하며 이는 Issue를 기반으로 한다. 
 단, 같은 범위의 기능이라면 같은 브랜치를 사용한다. 예를 들면, 회원가입 기능 구현 시 아이디 중복 체크, 비밀번호 확인, 아이디 유효성 확인 등은 회원가입 하나로 구분한다.
 
-1.2.1. Branch Naming Rule
+## 1.2.1. Branch Naming Rule
+
 - `main` : 개발이 완료된 산출물이 저장될 공간
 - `develop` : feature 브랜치에서 구현된 기능들이 merge될 브랜치
 - `feature` : 기능을 개발하는 브랜치, 이슈별/작업별로 브랜치를 생성하여 기능을 개발한다
@@ -32,7 +33,7 @@ feature/기능설명-이슈번호, fix/기능설명-이슈번호
 
 Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성되는 번호와 Issue의 간략한 설명 등을 조합하여 Branch의 이름을 결정한다. <Prefix>/<Description>-<Issue_Number> 의 양식을 따른다.
 
-1.3. Issue  
+# 1.3. Issue  
 
 - 작업 시작 전 Issue 생성이 선행되어야 한다. Issue는 작업 단위, 기능 단위로 생성하며 생성 후 표시되는 Issue Number를 참조하여 Branch Name과 Commit Message를 작성한다.
 
