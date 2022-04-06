@@ -13,7 +13,7 @@
 
 [기획서]()  
 [DB Schema](https://github.com/bn-tw2020/todo-list/wiki/DB-schema)  
-[API 문서]()  
+[API 문서](https://nosy-frame-012.notion.site/To-Do-List-API-3c09956db64a431ab506df91f5204cc0)
 
 ## 📔 Daily Scrum
 
