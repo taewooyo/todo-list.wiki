@@ -12,7 +12,7 @@
 ## 📝  프로젝트 설계
 
 [기획서]()  
-[DB Schema]()  
+[DB Schema](https://github.com/bn-tw2020/todo-list/wiki/DB-schema)  
 [API 문서]()  
 
 ## 📔 Daily Scrum
