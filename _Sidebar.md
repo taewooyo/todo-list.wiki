@@ -18,6 +18,7 @@
 ## 📔 Daily Scrum
 
 [2022-04-04](https://github.com/bn-tw2020/todo-list/wiki/2022-04-04)  
-[2022-04-05](https://github.com/bn-tw2020/todo-list/wiki/2022-04-05)    
+[2022-04-05](https://github.com/bn-tw2020/todo-list/wiki/2022-04-05)  
+[2022-04-06](https://github.com/bn-tw2020/todo-list/wiki/2022-04-06)  
 
 ## 🍏 주차 회고록
