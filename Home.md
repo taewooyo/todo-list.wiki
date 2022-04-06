@@ -4,7 +4,7 @@
 
 [Coding Convention]() 
 
-[DB Schema]()  
+[DB Schema](https://github.com/bn-tw2020/todo-list/wiki/DB-schema)  
 
 [API 문서]()  
 
