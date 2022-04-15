@@ -26,5 +26,3 @@
 [2022-04-13](https://github.com/bn-tw2020/todo-list/wiki/2022-04-13)  
 [2022-04-14](https://github.com/bn-tw2020/todo-list/wiki/2022-04-14)  
 [2022-04-15](https://github.com/bn-tw2020/todo-list/wiki/2022-04-15)  
-
-## 🍏 주차 회고록
